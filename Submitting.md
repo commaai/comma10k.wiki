@@ -21,3 +21,5 @@ Do this first if you haven't setup the remote upstream:
    git commit -m "xxx - yyy fixes"
    git push
 5. Create a PR into Comma's repo from github.com
+
+https://docs.google.com/document/d/1gO65cVNYTvvhwhrbx3-UdZ5DvoqROfvu1LpdEDto9AM/edit
