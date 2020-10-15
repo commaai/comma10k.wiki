@@ -9,14 +9,14 @@ https://www.youtube.com/watch?v=E9pAmaMS23k
 * if it moves with the reference frame of your car, it's "my car"
 
 
-`>  0 - #ffffff - empty`
-`>  1 -         - sky (deprecated, now undrivable)`
-`>  2 - #402020 - road`
-`>  3 - #ff0000 - lane markings (drivable, right now includes some non lane markings, remove these!)`
-`>  4 - #808060 - undrivable`
-`>  5 - #00ff66 - movable (split into vehicles and people/animals?, actually don't)`
-`>  6 -         - signs and traffic lights (deprecated, now undrivable)`
-`>  7 - #cc00ff - my car`
+`>  0 - #ffffff - empty
+>  1 -         - sky (deprecated, now undrivable)
+>  2 - #402020 - road
+>  3 - #ff0000 - lane markings (drivable, right now includes some non lane markings, remove these!)
+>  4 - #808060 - undrivable
+>  5 - #00ff66 - movable (split into vehicles and people/animals?, actually don't)
+>  6 -         - signs and traffic lights (deprecated, now undrivable)
+>  7 - #cc00ff - my car`
 
 
 # Lane Markings
