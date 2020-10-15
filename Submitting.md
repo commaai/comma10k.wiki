@@ -3,3 +3,21 @@ https://www.youtube.com/watch?v=cz1MuH1rtR8
 https://www.youtube.com/watch?v=xzBo49ZjJuU
 
 https://www.youtube.com/watch?v=VRwSynCgGX4
+
+Here's what I typically do when working on a new batch:
+Do this first if you haven't setup the remote upstream:
+  git remote add upstream https://github.com/commaai/comma10k.git
+  git fetch upstream
+
+1. Rebase my master branch with comma's:
+   git checkout master
+   git pull upstream master
+   git push
+2. Create a new branch from the synced master
+   git checkout -b myNewBatch
+3. Make my changes to the files in this branch
+4. Commit and push those changes to my repo
+   git add .
+   git commit -m "xxx - yyy fixes"
+   git push
+5. Create a PR into Comma's repo from github.com
