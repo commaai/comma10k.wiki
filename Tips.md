@@ -7,6 +7,7 @@ https://www.youtube.com/watch?v=E9pAmaMS23k
 * far off tail lights should def be marked as movable
 * a road is anywhere nobody would look at you funny for driving a car
 * if it moves with the reference frame of your car, it's "my car"
+* "none of our segmentation relies on being particularly accurate" that's just for the final processing. the segnet training needs them to be very accurate, as a correct thing marked wrong will actually be penalized
 
 
  0 - #ffffff - empty
