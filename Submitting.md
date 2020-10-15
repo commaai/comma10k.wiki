@@ -4,6 +4,8 @@ https://www.youtube.com/watch?v=xzBo49ZjJuU
 
 https://www.youtube.com/watch?v=VRwSynCgGX4
 
+* When creating a branch to work on masks DO NOT create them from a previous branch that you have a PR for.  Create a new branch from the master branch.  This will prevent issues where your new PRs will contain mask changes from previous PRs
+
 Here's what I typically do when working on a new batch:
 Do this first if you haven't setup the remote upstream:
   git remote add upstream https://github.com/commaai/comma10k.git
