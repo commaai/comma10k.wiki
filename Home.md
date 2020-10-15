@@ -2,7 +2,7 @@ Welcome to the comma10k wiki!
 
 * [Github Submission Workflow](../wiki/Submitting)
 * Github Reviewing Workflow
-* Editing - GIMP
+* [Editing - GIMP](../wiki/GIMP)
 * Editing - Photoshop
 * [Web Viewers](../wiki/Web-Viewers)
 * [Tips for Labeling](../wiki/Tips)
