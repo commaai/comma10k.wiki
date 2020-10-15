@@ -6,6 +6,8 @@ https://www.youtube.com/watch?v=VRwSynCgGX4
 
 * When creating a branch to work on masks DO NOT create them from a previous branch that you have a PR for.  Create a new branch from the master branch.  This will prevent issues where your new PRs will contain mask changes from previous PRs
 
+* keep master synced with comma's branch by rebasing before creating a new branch so it's using the most recent version of master
+
 Here's what I typically do when working on a new batch:
 Do this first if you haven't setup the remote upstream:
   git remote add upstream https://github.com/commaai/comma10k.git
