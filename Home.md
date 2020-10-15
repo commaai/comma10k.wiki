@@ -1,6 +1,6 @@
 Welcome to the comma10k wiki!
 
-* Github Submission Workflow
+* [Github Submission Workflow](../wiki/Submitting)
 * Github Reviewing Workflow
 * Editing - GIMP
 * Editing - Photoshop
