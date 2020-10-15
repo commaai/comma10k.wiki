@@ -8,6 +8,14 @@ https://www.youtube.com/watch?v=E9pAmaMS23k
 * a road is anywhere nobody would look at you funny for driving a car
 * if it moves with the reference frame of your car, it's "my car"
 * "none of our segmentation relies on being particularly accurate" that's just for the final processing. the segnet training needs them to be very accurate, as a correct thing marked wrong will actually be penalized
+A few additional annotator notes that I have distilled from the channel (let me know if anything is wrong):
+* Don't mark the black high contrast paint around lane markers (unless somehow the black paint is the only lane marker)
+* Do mark the reflective lane turtles, but only if they are used as lane markers
+* Don't mark any interior cross-hatching that may appear at a divider, only mark the exterior lane demarcation.
+* Mark anything that is drive-able as road (including driveways, parking lots, and gravel shoulders)
+* Movable includes anything that could move (generally under its own power) including parked cars and trailers, but not trash cans.
+* Marking lane markings and vehicles out on the horizon is tough, but important.  Use your human intuition for what is a vehicle or lane marker.
+* If using img-labler, anything without a mask will be marked as undrivable.
 
 
  0 - #ffffff - empty
