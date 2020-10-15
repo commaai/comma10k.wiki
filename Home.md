@@ -7,7 +7,7 @@ Welcome to the comma10k wiki!
 * [Editing - Web ErikB](../wiki/ErikB-img-labler)
 * [Web Viewers](../wiki/Web-Viewers)
 * [Tips for Labeling](../wiki/Tips)
-* [Add Your Own driving Images to the Data Set](../wiki/User-Added-Images)
+* [Add Your Own Driving Images to the Data Set](../wiki/User-Added-Images)
 
 # Community Task Spreadsheets
 
