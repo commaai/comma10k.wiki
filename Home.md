@@ -5,7 +5,7 @@ Welcome to the comma10k wiki!
 * Editing - GIMP
 * Editing - Photoshop
 * [Web Viewers](../wiki/Web-Viewers)
-* Tips for Labeling
+* [Tips for Labeling](../wiki/Tips)
 
 # Community Task Spreadsheets
 
