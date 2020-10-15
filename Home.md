@@ -6,3 +6,7 @@ Welcome to the comma10k wiki!
 * Editing - Photoshop
 * [Web Viewers](../wiki/Web-Viewers)
 * Tips for Labeling
+
+# Community Task Spreadsheets
+
+* https://docs.google.com/spreadsheets/d/1ZKqku0cAyWY0ELY5L2qsKYYYA2AMGbgAn4p53uoT3v8/edit#gid=0
