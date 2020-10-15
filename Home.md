@@ -1,6 +1,8 @@
 Welcome to the comma10k wiki!
 
-* Github Workflow
+* Github Submission Workflow
+* Github Reviewing Workflow
 * Editing - GIMP
 * Editing - Photoshop
 * Web Viewers
+* Tips for Labeling
