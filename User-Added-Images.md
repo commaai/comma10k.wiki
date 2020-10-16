@@ -93,7 +93,8 @@ Go back to the Linux Shell window
 Enter the command formatted with the segment info and frame number  
 Press Enter  
 _You will see “got api response”_  
-A .png image will be created in the openpilot folder  
+A .png image will be created in the openpilot folder like the following example:  
+`uxxx_23b69975490100e4_2020-06-29--13-54-04_3_600.png`  
 
 5. **Rename Image File**  
 Check to see the last submitted user image number  
