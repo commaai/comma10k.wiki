@@ -68,8 +68,12 @@ Choose "VLC media player"
 Watching the video to find the desired image  
 _Note: VLC does not show a timestamp for .hevc files_  
 Open your smartphone's stopwatch app  
-Start the video from the beginning and start the timer simultaneously  
+Start the video from the beginning and start the stopwatch simultaneously  
 Stop the stopwatch at the desired image  
-Multiply the number of seconds by 30 to get the image's frame number
+Multiply the number of seconds by 30 to get the image's **frame number**
+
+3. **Run the Fetch Image Script**  
+search 'Notepad' in windows search bar and open it
+
 
 
