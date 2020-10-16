@@ -24,7 +24,7 @@ Once complete, close the Powershell window
 3. Download and install Ubuntu 1804  
 https://www.microsoft.com/en-us/p/ubuntu-1804-lts/9n9tngvndl3q
 
-4. Download and install VLC Media Player  
+4. Download and install VLC media player  
 https://www.videolan.org/vlc/  
 
 5. Download specific openpilot version to windows  
@@ -63,4 +63,9 @@ Login to the google account that is paired with your openpilot device.
 Open a new web browser window  
 Go to [https://my.comma.ai/](https://my.comma.ai/)  
 Download the segment video file that includes the desired image frame  
+Right click on the .hevc file and select "Open with.."  
+Choose "VLC media player"  
+Watching the video to find the desired image  
+Using your phone's stopwatch, 
+Multiply the number of seconds by 30 to get the image's frame number
 
