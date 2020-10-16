@@ -30,7 +30,12 @@ Click the "Extract all" button
 In the "Select a Destination" box, type "C:\openpilot"
 
 5. **Run Install Commands**  
-Go to the C:\openpilot folder in File Explorer
+Go to the C:\openpilot folder in File Explorer  
+Hold the Shift key and right click on the white background  
+Select "Open Linux Shell here"  
+Type in the following commands  
+`cd tools`  
+`./ubuntu_setup.sh`  
 
 
 
