@@ -33,12 +33,12 @@ In the "Select a Destination" box, type "C:\openpilot"
 Go to the C:\openpilot folder in File Explorer  
 Hold the Shift key and right click on the white background  
 Select "Open Linux Shell here"  
-Type in the following commands  
+Type in the following commands:  
 `cd tools`  
 Press Enter  
 `./ubuntu_setup.sh`  
 Press Enter   
-_Setup will take about 10-30 minutes_
+_Setup will take about 10-30 minutes_  
 `pip3 install -r requirements.txt && pip3 install pillow`
 
 
