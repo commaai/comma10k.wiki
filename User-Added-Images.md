@@ -80,7 +80,7 @@ Replace the **F** in the template with the frame number calculated from the vide
 In the [my.comma.ai](https://my.comma.ai/) explorer, click "copy current segment” for the desired video  
 On a new line, paste the segment info into Notepad  
 Note the last number in the segment info  
-Replace the **N** in the template with the segment info's last  
+Replace the **N** in the template with the segment info's last number  
 Delete the ending number and two dashes `--N` from the segment info  
 Replace the **X** in the template with the shortened segment info  
 _For example: your segment info would start like this_  
