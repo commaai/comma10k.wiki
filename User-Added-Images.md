@@ -72,7 +72,7 @@ Start the video from the beginning and start the stopwatch simultaneously
 Stop the stopwatch at the desired image  
 Multiply the number of seconds by 30 to get the image's **frame number**
 
-3. **Run the Fetch Image Script**  
+3. **Format a Fetch Image Script Command**  
 search 'Notepad' in the Windows search bar and open it  
 Copy then paste the following template into Notepad  
 `C:\openpilot=/mnt/c/Users/endof/desktop/openpilot python3 tools/scripts/fetch_image_from_route.py "X" N F`  
@@ -88,5 +88,6 @@ _For example: your segment info would start like this_
 _...and your edited template command should look like this_  
 `C:\openpilot=/mnt/c/Users/endof/desktop/openpilot python3 tools/scripts/fetch_image_from_route.py "23b69975490100e4|2020-06-29--13-54-04" 3 600`  
 
+4. **Run Fetch Image Script**  
 
 
