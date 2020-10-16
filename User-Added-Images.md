@@ -102,7 +102,7 @@ Press Crtl+F to use the search function
 type `u0` to find the first user image on the list    
 Use the arrows to find the following user images  
 Pick the next number that has not already been used for your image  
-In File Explorer, change the beginning of the image file name  
+In File Explorer, rename the beginning of the image file name `u000`  
 For example, the second user image's file should look like the following:  
 `u002_23b69975490100e4_2020-06-29--13-54-04_3_600.png`  
 
