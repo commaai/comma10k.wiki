@@ -8,7 +8,7 @@ https://github.com/commaai/openpilot/commit/d1d2984f366e6b541b80c5364cd1f17f817e
 
 # Windows with WSL (Windows Subsystem for Linux)
 
-1. Update Windows to at least the Windows 10 May 2020 Update 
-> https://support.microsoft.com/en-gb/help/4028685/windows-10-get-the-update
+1. Update Windows to at least the Windows 10 May 2020 Update  
+https://support.microsoft.com/en-gb/help/4028685/windows-10-get-the-update
 
 2. https://www.microsoft.com/en-us/p/ubuntu-1804-lts/9n9tngvndl3q
