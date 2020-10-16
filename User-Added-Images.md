@@ -73,15 +73,16 @@ Stop the stopwatch at the desired image
 Multiply the number of seconds by 30 to get the image's **frame number**
 
 3. **Run the Fetch Image Script**  
-In the [my.comma.ai](https://my.comma.ai/) explorer, click "copy current segment” for the desired video  
 search 'Notepad' in the windows search bar and open it  
-Paste the segment info into Notepad  
-Copy then paste the following template onto a new line in Notepad  
+Copy then paste the following template into Notepad  
 `C:\openpilot=/mnt/c/Users/endof/desktop/openpilot python3 tools/scripts/fetch_image_from_route.py "X" N F`  
-Select all of the segment info except the ending number and two dashes `--3`  
-Copy then replace the X in the template with this shortened segment  
-Then replace the N in the template with the ending number
-Then replace the F in the template with the frame number selected from the video  
+Replace the **F** in the template with the frame number calculated from the video  
+In the [my.comma.ai](https://my.comma.ai/) explorer, click "copy current segment” for the desired video  
+On a new line, paste the segment info into Notepad  
+Note the last number in the segment info  
+Replace the **N** in the template with the segment info's last  
+Delete the ending number and two dashes `--N` from the segment info  
+Replace the **X** in the template with the shortened segment info 
 
 
 
