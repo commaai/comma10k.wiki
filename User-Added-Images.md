@@ -97,9 +97,9 @@ A .png image will be created in the openpilot folder
 
 5. **Rename File and Submit**  
 Check to see the last submitted user image number  
-Go to the [Spreadsheet](https://docs.google.com/spreadsheets/d/1ZKqku0cAyWY0ELY5L2qsKYYYA2AMGbgAn4p53uoT3v8/edit#gid=0)
-Press Crtl+F to use the search function
-type `u001` to find the first user image on the list
+Go to the [Spreadsheet](https://docs.google.com/spreadsheets/d/1ZKqku0cAyWY0ELY5L2qsKYYYA2AMGbgAn4p53uoT3v8/edit#gid=0)  
+Press Crtl+F to use the search function  
+type `u001` to find the first user image on the list  
 
 
 
