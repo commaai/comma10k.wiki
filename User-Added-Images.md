@@ -66,6 +66,10 @@ Download the segment video file that includes the desired image frame
 Right click on the .hevc file and select "Open with.."  
 Choose "VLC media player"  
 Watching the video to find the desired image  
-Using your phone's stopwatch, 
+_Note: VLC doesnt show a timestamp for .hevc files_  
+Open your smartphone's stopwatch app  
+Start the video from the beginning and start the timer simultaneously  
+Stop the stopwatch at the desired image  
 Multiply the number of seconds by 30 to get the image's frame number
+
 
