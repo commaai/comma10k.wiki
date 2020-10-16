@@ -97,10 +97,8 @@ A .png image will be created in the openpilot folder like the following example:
 `uxxx_23b69975490100e4_2020-06-29--13-54-04_3_600.png`  
 
 5. **Rename Image File**  
-Go to the [Spreadsheet](https://docs.google.com/spreadsheets/d/1ZKqku0cAyWY0ELY5L2qsKYYYA2AMGbgAn4p53uoT3v8/edit#gid=0) to see the last submitted user image number  
-Press Crtl+F to use the search function  
-type `u0` to find the first user image on the list with the **u** prefix  
-Use the arrows to find the following user images  
+Go to the [Community Review Spreadsheet](https://docs.google.com/spreadsheets/d/1ZKqku0cAyWY0ELY5L2qsKYYYA2AMGbgAn4p53uoT3v8/edit#gid=1696538587&range=A1)
+Go to the "User Images" tab to see the last submitted user image number  
 Pick the next number that has not already been chosen for your image  
 In File Explorer, rename the beginning of the image file name `u000`  
 For example, the second user image's file should look like the following:  
