@@ -14,7 +14,7 @@ https://github.com/commaai/openpilot/commit/d1d2984f366e6b541b80c5364cd1f17f817e
 https://support.microsoft.com/en-gb/help/4028685/windows-10-get-the-update
 
 2. **Install WSL**  
-search 'PowerShell' in windows search bar  
+search 'PowerShell' in the Windows search bar  
 right click on the App and select "Run as administrator"  
 Type following command to install WSL  
 `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`  
@@ -73,7 +73,7 @@ Stop the stopwatch at the desired image
 Multiply the number of seconds by 30 to get the image's **frame number**
 
 3. **Run the Fetch Image Script**  
-search 'Notepad' in the windows search bar and open it  
+search 'Notepad' in the Windows search bar and open it  
 Copy then paste the following template into Notepad  
 `C:\openpilot=/mnt/c/Users/endof/desktop/openpilot python3 tools/scripts/fetch_image_from_route.py "X" N F`  
 Replace the **F** in the template with the frame number calculated from the video  
@@ -82,8 +82,11 @@ On a new line, paste the segment info into Notepad
 Note the last number in the segment info  
 Replace the **N** in the template with the segment info's last  
 Delete the ending number and two dashes `--N` from the segment info  
-Replace the **X** in the template with the shortened segment info 
-
+Replace the **X** in the template with the shortened segment info  
+_For example: your segment would start like the following_  
+`23b69975490100e4|2020-06-29--13-54-04--3`  
+_And your edited template command should look like the following_  
+`C:\openpilot=/mnt/c/Users/endof/desktop/openpilot python3 tools/scripts/fetch_image_from_route.py "23b69975490100e4|2020-06-29--13-54-04" 3 600`  
 
 
 
