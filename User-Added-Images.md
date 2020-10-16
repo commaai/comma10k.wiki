@@ -14,7 +14,7 @@ https://support.microsoft.com/en-gb/help/4028685/windows-10-get-the-update
 2. Install WSL  
 search 'PowerShell' in windows search bar  
 right click on the App and select "Run as administrator"  
-Type and run the following command to install WSL
+Type and run the following command to install WSL  
 `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
 
 3. Download and install Ubuntu 1804
