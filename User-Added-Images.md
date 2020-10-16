@@ -89,5 +89,9 @@ _...and your edited template command should look like this_
 `C:\openpilot=/mnt/c/Users/endof/desktop/openpilot python3 tools/scripts/fetch_image_from_route.py "23b69975490100e4|2020-06-29--13-54-04" 3 600`  
 
 4. **Run Fetch Image Script**  
+Go back to the Linux Shell window  
+Enter the command formatted with the segment info and frame number  
+Press Enter
+
 
 
