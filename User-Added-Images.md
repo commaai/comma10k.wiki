@@ -8,6 +8,8 @@ https://github.com/commaai/openpilot/commit/d1d2984f366e6b541b80c5364cd1f17f817e
 
 # Windows with WSL (Windows Subsystem for Linux)
 
+### Setup
+
 1. Update Windows to at least the Windows 10 Fall Creators Update (released in 2017).  
 https://support.microsoft.com/en-gb/help/4028685/windows-10-get-the-update
 
@@ -41,7 +43,11 @@ Press Enter
 _Setup will take about 10-30 minutes, then continue..._  
 `pip3 install -r requirements.txt && pip3 install pillow`
 
+### Retrieve an Image
 
-
-
-
+1. **Login to comma server**  
+Type in the following commands:  
+`cd ..`  
+Press Enter  
+`C:\openpilot=/mnt/c/Users/endof/Desktop/openpilot python3 tools/lib/auth.py`  
+Press Enter  
