@@ -1,4 +1,4 @@
-Submitting images into the comma10k may help improve the driving model for your unique area. Please follow the instruction below to capture an image from your openpilot drive videos, then submit to the github repository.
+Submitting images into the comma10k may help improve the driving model for your unique area. Please follow the instructions below to capture an image from your openpilot drive videos, then submit to the github repository.
 
 https://docs.google.com/document/d/1gO65cVNYTvvhwhrbx3-UdZ5DvoqROfvu1LpdEDto9AM/edit
 
