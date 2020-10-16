@@ -48,7 +48,7 @@ _Setup will take about 10-30 minutes, then continue..._
 Type in the following commands:  
 `cd ..`  
 Press Enter  
-`C:\openpilot=/mnt/c/Users/endof/Desktop/openpilot python3 tools/lib/auth.py`  
+`PYTHONPATH=/mnt/c/openpilot python3 tools/lib/auth.py`  
 Press Enter  
 _A browser window should automatically open._  
 Login to the google account that is paired with your openpilot device.  
@@ -69,7 +69,7 @@ Multiply the number of seconds by 30 to get the image's **frame number**
 3. **Format a Fetch Image Script Command**  
 search 'Notepad' in the Windows search bar and open it  
 Copy then paste the following template into Notepad  
-`C:\openpilot=/mnt/c/Users/endof/desktop/openpilot python3 tools/scripts/fetch_image_from_route.py "X" N F`  
+`PYTHONPATH=/mnt/c/openpilot python3 tools/scripts/fetch_image_from_route.py "X" N F`  
 Replace the **F** in the template with the frame number calculated from the video  
 In the [my.comma.ai](https://my.comma.ai/) explorer, click "copy current segment” for the desired video  
 On a new line, paste the segment info into Notepad  
@@ -80,7 +80,7 @@ Replace the **X** in the template with the shortened segment info
 _For example: your segment info would start like this_  
 `23b69975490100e4|2020-06-29--13-54-04--3`  
 _...and your edited template command should look like this_  
-`C:\openpilot=/mnt/c/Users/endof/desktop/openpilot python3 tools/scripts/fetch_image_from_route.py "23b69975490100e4|2020-06-29--13-54-04" 3 600`  
+`PYTHONPATH=/mnt/c/openpilot python3 tools/scripts/fetch_image_from_route.py "23b69975490100e4|2020-06-29--13-54-04" 3 600`  
 
 4. **Run Fetch Image Script**  
 Go back to the Linux Shell window  
