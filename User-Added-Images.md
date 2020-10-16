@@ -37,9 +37,8 @@ Type in the following commands
 `cd tools`  
 Press Enter  
 `./ubuntu_setup.sh`  
-Press Enter  
-Enter your password when asked  
-Setup will take about 10-30 minutes
+Press Enter   
+_Setup will take about 10-30 minutes_
 
 
 
