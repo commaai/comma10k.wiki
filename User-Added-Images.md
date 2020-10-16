@@ -91,7 +91,10 @@ _...and your edited template command should look like this_
 4. **Run Fetch Image Script**  
 Go back to the Linux Shell window  
 Enter the command formatted with the segment info and frame number  
-Press Enter
+Press Enter  
+_You will see “got api response”_  
+A .png image will be created in the openpilot folder  
+
 
 
 
