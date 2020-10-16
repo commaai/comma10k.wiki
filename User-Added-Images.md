@@ -83,9 +83,9 @@ Note the last number in the segment info
 Replace the **N** in the template with the segment info's last  
 Delete the ending number and two dashes `--N` from the segment info  
 Replace the **X** in the template with the shortened segment info  
-_For example: your segment would start like the following_  
+_For example: your segment info would start like this_  
 `23b69975490100e4|2020-06-29--13-54-04--3`  
-_And your edited template command should look like the following_  
+_...and your edited template command should look like this_  
 `C:\openpilot=/mnt/c/Users/endof/desktop/openpilot python3 tools/scripts/fetch_image_from_route.py "23b69975490100e4|2020-06-29--13-54-04" 3 600`  
 
 
