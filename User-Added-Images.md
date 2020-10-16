@@ -74,7 +74,9 @@ Multiply the number of seconds by 30 to get the image's **frame number**
 
 3. **Run the Fetch Image Script**  
 search 'Notepad' in windows search bar and open it  
-Copy the following template into Notepad  
+Copy then paste the following template into Notepad  
 `C:\openpilot=/mnt/c/Users/endof/desktop/openpilot python3 tools/scripts/fetch_image_from_route.py "X" N F`  
+Click "copy current segment” in the [my.comma.ai](https://my.comma.ai/) explorer  
+Paste on a new line in Notepad
 
 
