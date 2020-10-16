@@ -8,4 +8,4 @@ https://github.com/commaai/openpilot/commit/d1d2984f366e6b541b80c5364cd1f17f817e
 
 # Windows with WSL (Windows Subsystem for Linux)
 
-1. 
+1. Follow the instructions here to install Ubuntu https://ubuntu.com/tutorials/ubuntu-on-windows
