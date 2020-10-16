@@ -55,3 +55,8 @@ _A browser window should automatically open._
 Login to the google account that is paired with your openpilot device.  
 
 2. **Select an image frame**  
+Download and install [VLC Player](https://www.videolan.org/vlc/)  
+Open a new web browser window  
+Go to [https://my.comma.ai/](https://my.comma.ai/)  
+Download the segment video file that includes the desired image frame  
+
