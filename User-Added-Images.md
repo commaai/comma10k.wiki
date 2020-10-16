@@ -39,6 +39,7 @@ Press Enter
 `./ubuntu_setup.sh`  
 Press Enter   
 _Setup will take about 10-30 minutes_
+`pip3 install -r requirements.txt && pip3 install pillow`
 
 
 
