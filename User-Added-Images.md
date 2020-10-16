@@ -19,3 +19,11 @@ Type and run the following command to install WSL
 
 3. Download and install Ubuntu 1804
 https://www.microsoft.com/en-us/p/ubuntu-1804-lts/9n9tngvndl3q
+
+4. Download specific openpilot repo to windows  
+Go to link https://github.com/commaai/openpilot/tree/d1d2984f366e6b541b80c5364cd1f17f817ecb02  
+Click the green "Code" button
+Click "Download ZIP"
+
+5. Extract the ZIP file
+
