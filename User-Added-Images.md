@@ -11,7 +11,7 @@ https://github.com/commaai/openpilot/commit/d1d2984f366e6b541b80c5364cd1f17f817e
 1. Update Windows to at least the Windows 10 Fall Creators Update (released in 2017).  
 https://support.microsoft.com/en-gb/help/4028685/windows-10-get-the-update
 
-2. Install WSL  
+2. **Install WSL**
 search 'PowerShell' in windows search bar  
 right click on the App and select "Run as administrator"  
 Type and run the following command to install WSL  
