@@ -19,10 +19,13 @@ right click on the App and select "Run as administrator"
 Type and run the following command to install WSL  
 `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
 
-3. Download and install Ubuntu 1804
+3. Download and install Ubuntu 1804  
 https://www.microsoft.com/en-us/p/ubuntu-1804-lts/9n9tngvndl3q
 
-4. Download specific openpilot version to windows  
+4. Download and install VLC Player
+https://www.videolan.org/vlc/  
+
+5. Download specific openpilot version to windows  
 Go to link https://github.com/commaai/openpilot/tree/d1d2984f366e6b541b80c5364cd1f17f817ecb02  
 Click the green "Code" button  
 Click "Download ZIP"  
@@ -55,7 +58,6 @@ _A browser window should automatically open._
 Login to the google account that is paired with your openpilot device.  
 
 2. **Select an image frame**  
-Download and install [VLC Player](https://www.videolan.org/vlc/)  
 Open a new web browser window  
 Go to [https://my.comma.ai/](https://my.comma.ai/)  
 Download the segment video file that includes the desired image frame  
