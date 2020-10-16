@@ -38,3 +38,10 @@ A few additional annotator notes that I have distilled from the channel (let me 
 # Lane Markings
 
 If you're really interested, here is a whole study done by the Montana DOT on high contrast markings: https://www.mdt.mt.gov/other/webdata/external/research/docs/epsl/bead_technology/EVAL_MAR16-1.pdf
+
+
+* Include fading in pixels around lane lines
+
+![](https://camo.githubusercontent.com/8f450bbae6287c51a9ccf39ce2e84918f2a57e18/68747470733a2f2f692e696d6775722e636f6d2f6c4965713156582e706e67)
+
+![](https://camo.githubusercontent.com/0bd260f324f235097004d2ab7b032a266d7c9148/68747470733a2f2f692e696d6775722e636f6d2f45434e765131372e706e67)
