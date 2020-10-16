@@ -1,13 +1,5 @@
 Submitting images into the comma10k may help improve the driving model for your unique area. Please follow the instructions below to capture an image from your openpilot drive videos. Then you can submit it to the github repository for inclusion in model training.
 
-https://docs.google.com/document/d/1gO65cVNYTvvhwhrbx3-UdZ5DvoqROfvu1LpdEDto9AM/edit
-
-Fetch Image Script
-
-https://github.com/commaai/openpilot/commit/d1d2984f366e6b541b80c5364cd1f17f817ecb02
-
-`if you added labelled images from a comma two / EON we would accept them, grab them with FrameReader from the hevc file -geohot`
-
 # Windows with WSL (Windows Subsystem for Linux)
 
 ### Setup
@@ -114,3 +106,11 @@ For example, the second user image's file should look like the following:
 ### Submit to Github  
 
 
+
+***
+
+https://docs.google.com/document/d/1gO65cVNYTvvhwhrbx3-UdZ5DvoqROfvu1LpdEDto9AM/edit
+
+Fetch Image Script - https://github.com/commaai/openpilot/commit/d1d2984f366e6b541b80c5364cd1f17f817ecb02
+
+`if you added labelled images from a comma two / EON we would accept them, grab them with FrameReader from the hevc file -geohot`
