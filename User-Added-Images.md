@@ -97,8 +97,7 @@ A .png image will be created in the openpilot folder like the following example:
 `uxxx_23b69975490100e4_2020-06-29--13-54-04_3_600.png`  
 
 5. **Rename Image File**  
-Check to see the last submitted user image number  
-Go to the [Spreadsheet](https://docs.google.com/spreadsheets/d/1ZKqku0cAyWY0ELY5L2qsKYYYA2AMGbgAn4p53uoT3v8/edit#gid=0)  
+Go to the [Spreadsheet](https://docs.google.com/spreadsheets/d/1ZKqku0cAyWY0ELY5L2qsKYYYA2AMGbgAn4p53uoT3v8/edit#gid=0) to see the last submitted user image number  
 Press Crtl+F to use the search function  
 type `u0` to find the first user image on the list with the **u** prefix  
 Use the arrows to find the following user images  
