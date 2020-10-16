@@ -35,8 +35,11 @@ Hold the Shift key and right click on the white background
 Select "Open Linux Shell here"  
 Type in the following commands  
 `cd tools`  
+Press Enter
 `./ubuntu_setup.sh`  
-
+Press Enter  
+Enter your password when asked  
+Setup will take about 10-30 minutes
 
 
 
