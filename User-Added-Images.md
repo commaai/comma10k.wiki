@@ -52,6 +52,6 @@ Press Enter
 `C:\openpilot=/mnt/c/Users/endof/Desktop/openpilot python3 tools/lib/auth.py`  
 Press Enter  
 _A browser window should automatically open._  
-Login to the google account that's paired with your openpilot device.  
+Login to the google account that is paired with your openpilot device.  
 
 2. **Select an image frame**  
