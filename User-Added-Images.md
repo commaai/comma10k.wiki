@@ -24,7 +24,7 @@ Once complete, close the Powershell window
 3. Download and install Ubuntu 1804  
 https://www.microsoft.com/en-us/p/ubuntu-1804-lts/9n9tngvndl3q
 
-4. Download and install VLC Player  
+4. Download and install VLC Media Player  
 https://www.videolan.org/vlc/  
 
 5. Download specific openpilot version to windows  
