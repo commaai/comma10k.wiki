@@ -99,7 +99,7 @@ A .png image will be created in the openpilot folder
 Check to see the last submitted user image number  
 Go to the [Spreadsheet](https://docs.google.com/spreadsheets/d/1ZKqku0cAyWY0ELY5L2qsKYYYA2AMGbgAn4p53uoT3v8/edit#gid=0)  
 Press Crtl+F to use the search function  
-type `u0` to find the first user image on the list    
+type `u0` to find the first user image on the list with the **u** prefix  
 Use the arrows to find the following user images  
 Pick the next number that has not already been used for your image  
 In File Explorer, rename the beginning of the image file name `u000`  
