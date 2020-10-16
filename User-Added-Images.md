@@ -29,6 +29,8 @@ Click the pink "Extract" bar at the top
 Click the "Extract all" button  
 In the "Select a Destination" box, type "C:\openpilot"
 
+5. **Run Install Commands**  
+Go to the C:\openpilot folder in File Explorer
 
 
 
