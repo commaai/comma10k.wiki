@@ -1,5 +1,7 @@
 Welcome to the comma10k wiki!
 
+folder /imgs/ is the original 10,000 images, while /imgs2/ is a new set of pairs of fisheye and long distance images.
+
 * [Github Submission Workflow](../wiki/Submitting)
 * Github Reviewing Workflow
 * [Editing - GIMP](../wiki/GIMP)
