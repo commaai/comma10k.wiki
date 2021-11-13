@@ -2,7 +2,7 @@ Tutorials:
 * [https://www.youtube.com/watch?v=UjXnZT5xTB0](https://www.youtube.com/watch?v=UjXnZT5xTB0)
 * [https://www.youtube.com/watch?v=T7s814VJegQ](https://www.youtube.com/watch?v=T7s814VJegQ)
 
-`If you're using [img-labeler](https://erikbernheim.github.io/img-labeler/), make sure your zoom level is at 100% in your browser before saving your mask. If you have a 4k monitor check your scaling. Otherwise the mask size will be wrong and your PR will fail the check.`
+If you're using [img-labeler](https://erikbernheim.github.io/img-labeler/), make sure your zoom level is at 100% in your browser before saving your mask. If you have a 4k monitor check your scaling. Otherwise the mask size will be wrong and your PR will fail the check.
 
 * View a pixel accurate preview of your mask with O
 * Hide control points with [
