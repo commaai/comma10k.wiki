@@ -13,4 +13,4 @@ folder /imgs/ is the original 10,000 images, while /imgs2/ is a new set of pairs
 
 # Community Task Spreadsheets
 
-* https://docs.google.com/spreadsheets/d/1ZKqku0cAyWY0ELY5L2qsKYYYA2AMGbgAn4p53uoT3v8/edit#gid=0
+* https://docs.google.com/spreadsheets/d/1ZKqku0cAyWY0ELY5L2qsKYYYA2AMGbgAn4p53uoT3v8/edit#gid=1040545508
