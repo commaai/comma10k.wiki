@@ -1,7 +1,7 @@
-
-
+## Video Examples: 
 https://www.youtube.com/watch?v=E9pAmaMS23k
 
+## General Tips: 
 * if it's an actual curb (raised off the road) then it's undriveable
 * halo around the light is not the light
 * far off tail lights should def be marked as movable
@@ -14,7 +14,7 @@ A few additional annotator notes that I have distilled from the channel (let me 
 * Mark anything that is drive-able as road (including driveways, parking lots, and gravel shoulders)
 * Movable includes anything that could move (generally under its own power) including parked cars and trailers, but not trash cans.
 * Marking lane markings and vehicles out on the horizon is tough, but important.  Use your human intuition for what is a vehicle or lane marker.
-* If using img-labler, anything without a mask will be marked as undrivable.
+* If using [img-labeler](https://erikbernheim.github.io/img-labeler/), anything without a mask will be marked as undrivable.
 
 
  0 - #ffffff - empty
